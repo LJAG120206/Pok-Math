@@ -1,0 +1,7 @@
+services:
+  pokemath:
+    build: .
+    container_name: pokemath-pwa
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:47392:80"
